@@ -89,7 +89,7 @@ If you use this code or formalization in your research, please cite:
 ```bibtex
 @misc{krishna2026axiom,
   title={Order-Dependent Axiom Erasure: Automated SMT Synthesis and Mitigation of Non-Commutative Belief Revision Attacks in Persistent AI Agents},
-  author={Krishna, Russel},
+  author={Russel, Krishna},
   year={2026},
   month={December},
   institution={Enkode Developers and Technologies Private Limited},
